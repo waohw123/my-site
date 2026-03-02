@@ -1,0 +1,1600 @@
+@font-face {
+    font-family: Regular; 
+    src: url(../fonts/Raleway-Regular.ttf);
+}
+@font-face {
+    font-family: Semi-Bold; 
+    src: url(../fonts/Raleway-SemiBold.ttf);
+}
+@font-face {
+    font-family: Medium; 
+    src: url(../fonts/Raleway-Medium.ttf);
+
+}
+@font-face {
+    font-family: Raleway-Bold; 
+    src: url(../fonts/Raleway-Bold.ttf);
+
+}
+@font-face {
+    font-family: Raleway-Light; 
+    src: url(../fonts/Raleway-Light.ttf);
+
+}
+@font-face {
+    font-family: OpenSans-Semi-Bold; 
+    src: url(../fonts/OpenSans-SemiBold.ttf);
+}
+@font-face {
+    font-family: OpenSans-Regular; 
+    src: url(../fonts/OpenSans-Regular.ttf);
+}
+
+
+$colororange: #5E2727;
+$darkredcolor: #342222;
+$colorwhite: #FFFFFF;
+$blackcolor: #000000;
+$graycolor: #777777;
+
+
+*{
+    padding: 0;
+    margin: 0;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.navbar{
+    width: 100%;
+    margin: auto; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    margin-top: 26px;
+    margin-left: auto; /* "Заталкивает" меню вправо */
+}
+.container{
+    max-width: 1350px;
+    margin-left: 285px;
+}
+
+.nav-list{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    font-family: Regular;
+    color: $graycolor;
+    margin-left: 498px;
+    font-weight: 400;
+    font-size: 18px;
+    white-space: nowrap;
+}
+.nav-link{
+    text-decoration: none;
+    color: $graycolor;
+    font-weight: 400;
+}
+/* кнопка с номером */
+.nav-number{ 
+    width: 177px;
+    height: 61px;
+    background-color: $darkredcolor; 
+    display: flex;
+    align-items: center;
+    color: $colorwhite;
+    font-size: 18px; 
+
+}
+.number-text{
+    font-family: Medium;
+    margin-left: 30px;
+}
+.nav-item{
+    margin-right: 32px;
+
+}
+ 
+.text-block{
+    width: 637px;
+    height: 245px;
+
+}
+.red{
+    color: $colororange;
+    font-family: Semi-Bold;
+    font-weight: 600;
+    font-size: 52px;
+    line-height: 119%;  
+}
+.black{
+    font-family: Semi-Bold;
+    font-weight: 600;
+    font-size: 52px;
+    line-height: 119%;
+}
+.text{
+    font-size: 16px;
+    color: $graycolor;
+    margin-top: 20px;
+    font-family: Medium;
+    line-height: 26px;
+}
+.button{ 
+    width: 162px;
+    height: 61px;
+    background-color: $darkredcolor;
+    display: flex;  /*текст находится в середине кнопки*/
+    justify-content: center; /*текст в середине от левого края*/
+    align-items: center; /*текст в середине от верха*/
+    color: $colorwhite;
+    font-size: 18px; 
+    margin-top: 30px;
+}
+.text_in_button{
+    font-family: Medium;
+}
+.one-list-pic{
+    display: flex;
+}
+
+
+.picture_1{
+    width: 968px;
+    height: 862px;
+    flex-shrink: 0;
+    margin-top: 19px;
+    margin-left: 7px;
+
+}
+.one_list{
+
+    margin: 0;
+    padding: 0;
+    padding-left: 285px;
+    margin-top: 251px;
+}
+
+.two_list{
+    margin: 0;
+    padding: 0;
+    margin-left: 53px;
+    width: 690px;
+    height: 626px;
+}
+
+.two_list_pic{
+    display: flex;
+    margin-top: 119px;
+}
+.about_us{
+    font-size: 18px;
+    color: $colororange;
+    font-family: Semi-Bold;
+    margin-top: 179px;
+    margin-left: -86px;
+}
+.title-block_2{
+    margin-top: 18px;
+    font-family: Semi-Bold;
+    line-height: 52px;
+    margin-left: -87px;
+
+}
+.title_black{
+    font-size: 42px;  
+    color:$blackcolor;
+
+
+}
+.title_red{
+    font-size: 42px;  
+    color:$colororange;
+    margin-left: 2px;
+}
+.title_red-2{
+    font-size: 42px;  
+    color: $colororange;
+
+}
+.title_black-2{
+    font-size: 42px;  
+    color: $blackcolor;
+    margin-left: -3px;
+}
+.title_black-3{
+    font-size: 42px;  
+    color: $blackcolor;
+}
+
+.text_block_2{
+    color: $graycolor;
+    font-size: 16px;
+    font-family: Medium;
+    margin-left: -86px;
+    line-height: 26px;
+}
+.text_one{
+    margin-bottom: 7px;
+    margin-top: 13px;
+    margin-left: 0px;
+}
+.button_2{
+    width: 153px;
+    height: 61px;
+    background-color: $darkredcolor;
+    display: flex;  /*текст находится в середине кнопки*/
+    justify-content: center; /*текст в середине от левого края*/
+    align-items: center; /*текст в середине от верха*/
+    color: $colorwhite;
+    font-size: 18px; 
+    margin-left: -86px;
+    margin-top: 35px;
+    font-family: Medium;
+}
+.more{
+    font-family: Medium;
+}
+.photo_2{
+    /* display: block; Чтобы избежать лишних отступов */
+    /* height: auto;   Сохраняем пропорции */
+    margin-left: 169px;
+}
+    // Начало третьего листа
+
+.three-list{
+    // display: flex;
+    // margin-top: 134px;
+    // line-height: 42px;
+    align-items: center; /* Выравнивание по центру */
+    margin-bottom: 158px;
+    margin-top: 154px
+}
+
+.title_three_list{
+    font-family: Semi-Bold;
+    font-size: 18px;
+    color:$colororange;
+    // margin-top: 0px;
+    margin-left: 919px;
+    margin-bottom: 14px;
+    margin-top: -10px;
+}  
+.Our{
+    font-family: Semi-Bold;
+    font-size: 42px;
+    color: $blackcolor;
+    margin-left: 836px;
+    margin-top: 42px;
+
+}
+.Projects{
+    font-family: Semi-Bold;
+    font-size: 42px;
+    color: $colororange ;
+    margin-left: 6px;
+    line-height: 1;
+    // margin-top: 42px;
+    // list-style: none;
+}
+.photo3{
+    position: absolute;
+    border-radius: 33px;
+    width: 1259px;
+    height: 625px;
+    margin-left: 330px;
+    margin-top: 64px;
+}
+.photo2{
+
+    position: absolute;
+    border-radius: 33px;
+    width: 1298px;
+    height: 601px;
+    margin-left: 310px;
+    margin-top: 89px;
+}
+.photo1{
+    position: absolute;
+    border-radius: 33px;
+    width: 1353px;
+    height: 625px;
+    margin-left: 284px;
+    margin-top: 114px;
+}
+
+
+.white_strelka{
+    width: 50px;
+    height: 50px;
+    margin-left: 195px;
+    margin-top: 400px;
+}
+.red_strelka{
+  margin-top: -50px;
+  margin-left: 1675px;  
+}
+.title_on_picture{
+    font-family: Semi-Bold;
+    font-size: 24px;
+    color: #FFFFFF;
+    position: absolute;
+    margin-left: 330px;
+    margin-top: 3px;
+
+}
+
+.semibold{
+    font-family: Semi-Bold;
+    color: #5E2727;
+}
+.middle_text_on_picture{
+    font-family: Regular;
+    font-size: 16px;
+    color: #FFFFFF;
+    position: absolute;
+    margin-left: 330px;
+    margin-top: 46px;
+    line-height: 26px;
+}
+.more_detail{
+    font-family: Semi-Bold;
+    font-size: 18px;
+    position: absolute;
+    margin-left: 330px;
+    color: #FFFFFF;
+    margin-top: 167px;
+}
+
+// начало четвертого листа
+.four_list{
+    margin-top: 505px;
+    display: flex;
+    flex-direction: column;
+}
+.Windows{
+    font-family: Semi-Bold;
+    font-size: 18px;
+    color: $colororange;
+    padding-left: 614px;
+}
+.black_four{
+    font-family: Semi-Bold;
+    font-size: 42px;
+    text-align: center;
+}
+
+.red_four{ 
+    font-family: Semi-Bold;
+    font-size: 42px;
+    margin-top: 8px;
+    color: $colororange;
+}
+
+.title_four_list{
+    padding-left: 314px;
+    padding-top: 12px;
+    width: 720px;
+    height: 116px;
+    line-height: 62px;
+    
+}
+
+.save-energy-header{
+    font-size: 20px;
+    font-family: Semi-Bold;
+    color: $blackcolor;
+    width: 240px;
+    margin-top: -19px;
+
+
+}
+
+
+
+.save-energy-text{
+    font-size: 16px;
+    font-family: Regular;
+    color: $graycolor;
+    line-height: 28px;
+    margin-top: -8px;
+    text-transform: capitalize;
+    width: 431px;
+
+}
+
+.cards{
+    display: flex;
+    margin-top: 51px;
+    margin-left: -314px;
+    max-width: 1350px;
+}
+
+.card1{
+    margin-right: 29px;
+}
+.card2{
+    margin-right: 29px;
+}
+.Increase-Safety-icon{
+    width: 60px;
+    height: 87px;
+}
+
+.Increase-Safety-header{
+    font-size: 20px;
+    font-family: Semi-Bold;
+    color: $blackcolor;
+    width: 165px;
+    margin-top: -23px;
+}
+.card3{
+    margin-right: -1351px;
+}
+.card4{
+    margin-top: 260px;
+}
+
+.card5{
+    margin-top: 260px;
+    margin-left: 30px;
+
+}
+
+.card6{
+    margin-top: 260px;
+    margin-left: 30px;
+}
+// начало пятого листа
+.five_list{
+    margin-top: 505px;
+    display: flex;
+    // flex-direction: column;
+}
+
+
+.testimonial-title{
+    font-family: Semi-Bold;
+    font-size: 9px;
+    color: $colororange;
+    padding-left: 910px;
+    margin-top: 241px;
+}
+.big-title{
+    margin-top: 11px;
+}
+.What_People{
+    font-family: Semi-Bold;
+    font-size: 42px;
+    color: $blackcolor;
+    padding-left: 667px;
+    margin-top: 1px;
+}
+.Says{
+    font-family: Semi-Bold;
+    font-size: 42px;
+    color: $colororange;
+    // padding-left: 667px;
+    margin-top: 1px;
+    padding-left: 7px;
+}
+.photo_man{
+    margin-top: 60px;
+    padding-left: 913px;
+}
+.strelki{
+    margin-top: 0px;
+    // display: inline-block
+}
+.white_strelka_two{
+    margin-left: 238px;
+    margin-top: 22px;
+}
+.red_strelka_two{
+    margin-top: -54px;
+    margin-left: 1400px;
+}
+.five_list_text{
+    font-family: Regular;
+    font-size: 16px; 
+    color: $graycolor;
+    margin-top: -49px;
+    margin-left: 239px;
+    line-height: 26px;
+    text-align: center;
+}
+.Craig_Berthed{
+    font-family: Raleway-Bold;
+    font-size: 24px;
+    color: $colororange;
+    margin-top: 60px;
+    margin-left: 883px;
+}
+.Client{
+    font-family: Raleway-Light;
+    font-size: 16px;
+    color: $blackcolor;
+    margin-top: 5px;
+    margin-left: 943px;
+}
+.stars{
+    margin-top: 13px;
+    margin-left: 910px;
+}
+.point{
+    margin-top: 56px;
+    margin-left: 931px;
+}
+.six_list{
+    margin-top: 261px;
+    display: flex;
+}
+.mini_title_six{
+    font-family: Semi-Bold;
+    font-size: 18px;
+    color: $colororange;
+    margin-top: 0px;
+    padding-left: 286px;
+}
+.big_title_six{
+    margin-top: 18px;
+}
+.black_six{
+    font-family: Semi-Bold;
+    font-size: 36px;
+    color: $blackcolor;
+    padding-left: 286px;
+}
+.red_six{
+    font-family: Semi-Bold;
+    font-size: 36px;
+    color: $colororange;
+    padding-left: 5px;
+}
+.image1{
+    margin-top: 38px;
+    margin-left: 285px;
+}
+.title_element1{
+    font-family: OpenSans-Semi-Bold;
+    font-size: 20px;
+    color: $colororange;
+    margin-top: -53px;
+    margin-left: 356px;
+}
+.text_element1{
+    font-family: OpenSans-Regular;
+    font-size: 16px;
+    color: $graycolor;
+    margin-top: 10px;
+    margin-left: 355px;
+    line-height: 26px;
+}
+.image2{
+    margin-top: 39px;
+    margin-left: 285px;
+}
+.title_element_2{
+    font-family: OpenSans-Semi-Bold;
+    font-size: 20px;
+    color: $colororange;
+    margin-top: -52px;
+    margin-left: 356px;
+}
+.text_element2{
+    font-family: OpenSans-Regular;
+    font-size: 16px;
+    color: $graycolor;
+    margin-top: 12px;
+    margin-left: 355px;
+    line-height: 26px;
+}
+.image3{
+    margin-top: 45px;
+    padding-left: 285px;
+}
+.title_element_3{
+    font-family: OpenSans-Semi-Bold;
+    font-size: 20px;
+    color: $colororange;
+    margin-top: -58px;
+    margin-left: 356px;
+}
+.text_element3{
+    font-family: OpenSans-Regular;
+    font-size: 16px;
+    color: $graycolor;
+    margin-top: 12px;
+    margin-left: 355px;
+    line-height: 26px;
+}
+.image4{
+    margin-top: 45px;
+    padding-left: 285px;
+}
+.title_element_4{
+    font-family: OpenSans-Semi-Bold;
+    font-size: 20px;
+    color: $colororange;
+    margin-top: -55px;
+    margin-left: 356px;
+}
+.text_element4{
+    font-family: OpenSans-Regular;
+    font-size: 16px;
+    color: $graycolor;
+    margin-top: 12px;
+    margin-left: 355px;
+    line-height: 26px;
+}
+.element4{
+    margin-top: 1px;
+}
+.six_list_big_photo{
+    margin-top: -807px;
+    padding-left: 938px;
+}
+
+.seven_list{
+    margin-top: 151px;
+    display: flex;
+}
+.mini_title_seven{
+    font-family: Semi-Bold;
+    font-size: 18px;
+    color: $colororange;
+    padding-left: 922px;
+}
+.big_title_seven{
+    margin-top: 10px;
+    display: flex;
+}
+.black_title_seven{
+    font-family: Semi-Bold;
+    font-size: 42px;
+    color: $blackcolor;
+    padding-left: 751px;
+    // margin-top: 1px;
+}
+.red_title_seven{
+    font-family: Semi-Bold;
+    font-size: 42px;
+    color: $colororange;
+    padding-left: 14px;
+    margin-top: 1px;
+}
+.photo_house_1{
+    margin-top: 40px;
+    padding-left: 285px;
+    border-radius: 20px;
+}
+.title_house_1{
+    font-family: Semi-Bold;
+    font-size: 24px;
+    color: $colororange;
+    padding-left: 285px;
+    margin-top: 15px;
+    line-height: 34px;
+}
+.text_house_1{
+    font-family: Regular;
+    font-size: 16px;
+    color: $graycolor;
+    margin-top: 3px;
+    padding-left: 285px;
+    line-height: 26px;
+}
+.Read_more{
+    font-family: Semi-Bold;
+    font-size: 16px;
+    color: $colororange;
+    padding-left: 285px;
+    margin-top: 15px;
+}
+.strelka_under_photo{
+    margin-top: -22px;
+    margin-left: 377px;
+}
+.photo_house_2{
+    margin-top: -533px;
+    padding-left: 745px;
+    border-radius: 20px;
+}
+.title_house_2{
+    font-family: Semi-Bold;
+    font-size: 24px;
+    color: $colororange;
+    padding-left: 745px;
+    margin-top: 13px;
+    line-height: 34px;
+}
+.text_house_2{
+    font-family: Regular;
+    font-size: 16px;
+    color: $graycolor;
+    margin-top: 5px;
+    padding-left: 745px;
+    line-height: 26px;
+}
+.Read_more2{
+    font-family: Semi-Bold;
+    font-size: 16px;
+    color: $colororange;
+    padding-left: 745px;
+    margin-top: 15px;
+}
+.strelka_under_photo2{
+    margin-top: -22px;
+    margin-left: 837px;
+}
+.photo_house_3{
+    margin-top: -533px;
+    padding-left: 1205px;
+    border-radius: 20px;
+}
+
+.title_house_3{
+    font-family: Semi-Bold;
+    font-size: 24px;
+    color: $colororange;
+    padding-left: 1204px;
+    margin-top: 13px;
+    line-height: 34px;
+}
+.text_house_3{
+    font-family: Regular;
+    font-size: 16px;
+    color: $graycolor;
+    margin-top: 5px;
+    padding-left: 1204px;
+    line-height: 26px;
+}
+.Read_more3{
+    font-family: Semi-Bold;
+    font-size: 16px;
+    color: $colororange;
+    padding-left: 1205px;
+    margin-top: 14px;
+}
+.strelka_under_photo3{
+    margin-top: -22px;
+    margin-left: 1297px;
+}
+.podval{
+    margin-top: 216px;
+    display: flex;
+}
+
+.podval_logo{
+    margin-top: 11px;
+    
+}
+.facebook{
+    margin-right: 10px;
+
+}
+.twitter{
+    margin-right: 10px;
+
+}
+.in{
+    margin-right: 10px;
+
+}
+.mini_logo{
+    display: flex;
+}
+.pinterest{
+    margin-right: 10px;
+
+}
+.Quick_Links{
+    font-family: Semi-Bold;
+    font-size: 22px;
+    font-weight: 600;
+    color: $colororange;
+    
+
+}
+.About_us2{
+    font-family: Regular;
+    font-size: 16px;
+    margin-top: 30px;
+
+}
+.Services2{
+    font-family: Regular;
+    font-size: 16px;
+    margin-top: 18px;
+
+}
+.Benefits{
+    font-family: Regular;
+    font-size: 16px;
+    margin-top: 18px;
+
+
+}
+.Blog2{
+    font-family: Regular;
+    font-size: 16px;
+    margin-top: 18px;
+
+}
+.Latest_News{
+    font-family: Regular;
+    font-size: 16px;
+    margin-top: 18px;
+
+}
+.Contact_Info{
+    font-family: Semi-Bold;
+    font-size: 22px;
+    font-weight: 600;
+    color: $colororange;
+}
+
+.stolbik_two{
+    margin-left: 76px; 
+}
+
+.logo_podval{
+    align-items: center;
+    margin-bottom: 43px;
+
+}
+
+.stolbik_three{
+    margin-left: 164px;
+}
+
+.title-pl-text{
+    font-weight: 600;
+    font-size: 16px;
+    text-transform: capitalize;
+    color: #363636;
+    font-family: Semi-Bold;
+    letter-spacing: 0.05em;
+}
+
+.subtitle-pl-text{
+    font-weight: 400;
+    font-size: 18px;
+    text-transform: capitalize;
+    color: #363636;
+    font-family: Regular;
+    margin-top: 10px;
+}
+
+.pl-card-text{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.phone-number-pl{
+    display: flex;
+    flex-direction: row;
+    margin-top: 29px;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+}
+
+.icon-pl{
+    margin-right: 12px;
+    
+}
+.icon-pl{
+    margin-right: 12px;
+    
+}
+.title-pl-text{
+    font-weight: 600;
+    font-size: 16px;
+    color: #363636;
+    font-family: Semi-Bold;
+    letter-spacing: 0.05em;
+}
+.subtitle-pl-text{
+    font-weight: 400;
+    font-size: 18px;
+    color: #363636;
+    font-family: Regular;
+    margin-top: 10px;
+}
+
+
+
+.icon-pl{
+    margin-right: 12px;
+    
+}
+.title-pl-text{
+    font-weight: 600;
+    font-size: 16px;
+    color: #363636;
+    font-family: Semi-Bold;
+    letter-spacing: 0.05em;
+}
+.subtitle-pl-text{
+    font-weight: 400;
+    font-size: 18px;
+    color: #363636;
+    font-family: Regular;
+    margin-top: 10px;
+}
+
+.otsp{
+    letter-spacing: -0.01em;
+}
+
+.lowercase{
+    text-transform: lowercase;
+}
+
+.backgroundp{
+    background-image: url(../images/phon.png);
+    padding: 1px;
+    height: 7258px;
+}
+// кнопка поиска
+.Subscribe_section{
+
+}
+
+.Subscribe{
+    font-family: Semi-Bold;
+    font-size: 22px;
+    color: $colororange;
+    padding-left: 122px;
+}
+.send-button{
+    width: 60px;
+    height: 44px;
+    color: $colororange;
+    background-color: #5E2727;
+    border: none;
+}
+
+
+.button_plane{
+    margin-right: 4px;
+}
+
+.input-text{
+    display: flex;
+    width: 330px;
+    background: rgba(94, 39, 39, 0.1);
+    align-items: center;
+    height: 50px;
+    
+}
+.email_stroka{
+    // padding-left: 1px;
+    width: 330px;
+    height: 50px;
+    background-color: #e0d9d8;
+    margin-top: 24px;
+    margin-left: 123px;
+    align-items: center;
+    display: flex;
+}
+.text_email_stroka{
+    font-family: Regular;
+    font-size: 14px;
+    color: #e0d9d8;
+    margin-top: -2px;
+}
+
+.style-email{
+    border: none;
+    background-color: #e0d9d8;
+    width: 308px;
+    height: 50px;
+    padding-left: 22px;
+    font-family: Regular;
+}
+
+/* ========== МОБИЛЬНАЯ АДАПТАЦИЯ ДЛЯ iPhone 12 Pro ========== */
+@media (max-width: 768px) {
+    html, body {
+        width: 100%;
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        margin-top: 15px;
+        padding: 0 15px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .header img {
+        width: 70px;
+        height: auto;
+    }
+
+    .nav-list {
+        display: flex !important;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        margin-left: 0 !important;
+        padding: 0 !important;
+        width: 100%;
+    }
+
+    .nav-item {
+        margin-right: 0 !important;
+    }
+
+    .nav-link {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+
+    .container {
+        max-width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+        padding: 0 15px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .nav-list {
+        display: none;
+    }
+
+    .nav-number {
+        width: 100%;
+        height: auto;
+        padding: 12px 15px;
+        text-align: center;
+        font-size: 14px;
+        width: 140px;
+        align-items: center;
+        justify-content: center;
+
+    }
+
+    .number-text {
+        margin-left: 0 !important;
+    }
+
+    /* Первая секция */
+    .one-list-pic {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .one_list {
+        margin: 0;
+        padding: 0 15px;
+        margin-top: 50px;
+        text-align: center;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .text-block {
+        width: 100%;
+        height: auto;
+    }
+
+    .black, .red {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .text {
+        font-size: 14px;
+        margin-top: 15px;
+        line-height: 1.5;
+    }
+
+    .button {
+        width: 150px;
+        height: 50px;
+        margin: 20px auto 0;
+        font-size: 16px;
+    }
+
+    .picture_1 {
+        width: 100%;
+        height: auto;
+        margin: 30px 0 0 0;
+        max-width: 100%;
+    }
+
+    .picture_1 img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Вторая секция */
+    .two_list_pic {
+        display: flex;
+        flex-direction: column;
+        margin-top: 40px;
+    }
+
+    .photo_2 {
+        margin-left: 0;
+        padding: 0 15px;
+        margin-bottom: 30px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .photo_2 img {
+        width: 100%;
+        height: auto;
+        border-radius: 20px;
+    }
+
+    .two_list {
+        margin: 0;
+        padding: 0 15px;
+        margin-left: 0;
+        width: 100%;
+        height: auto;
+        box-sizing: border-box;
+    }
+
+    .about_us {
+        margin-top: 20px;
+        margin-left: 0;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .title-block_2 {
+        margin-top: 15px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .title_black, .title_red, .title_red-2, .title_black-2, .title_black-3 {
+        font-size: 22px;
+        line-height: 1.3;
+    }
+
+    .text_block_2 {
+        margin-left: 0;
+        font-size: 14px;
+        text-align: justify;
+    }
+
+    .button_2 {
+        margin-left: 0;
+        margin: 20px auto 0;
+        width: 140px;
+    }
+
+    /* Третья секция */
+    .three-list {
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+
+    .title_three_list {
+        margin-left: 0;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .Our, .Projects {
+        display: block;
+        margin-left: 0;
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .Our {
+        margin-top: 15px;
+    }
+
+    .Projects {
+        margin-top: 5px;
+    }
+
+    .photo3, .photo2, .photo1 {
+        position: static !important;
+        width: 100vw !important;
+        height: auto !important;
+        margin: 0 !important;
+        margin-left: calc(-50vw + 50%) !important;
+        border-radius: 0px;
+        margin-top: 30px !important;
+        padding: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    .white_strelka, .red_strelka {
+        display: none;
+    }
+
+    .title_on_picture, .middle_text_on_picture, .more_detail {
+        display: none;
+    }
+
+    /* Четвёртая секция */
+    .four_list {
+        margin-top: 40px;
+        padding: 0 15px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .Windows {
+        padding-left: 0;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .title_four_list {
+        padding-left: 0;
+        width: 100%;
+        height: auto;
+        line-height: 1.3;
+    }
+
+    .black_four, .red_four {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .cards {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 30px;
+        margin-left: 0;
+        max-width: 100%;
+        padding: 0;
+    }
+
+
+    .card1, .card2, .card3, .card4, .card5, .card6 {
+        margin-right: 0 !important;
+        margin-top: 0 !important;
+        margin-left: 0 !important;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+
+    .save-energy-header, .Increase-Safety-header {
+        width: 100%;
+        margin-top: 15px;
+        font-size: 18px;
+    }
+
+    .save-energy-text {
+        width: 100%;
+        font-size: 14px;
+        margin-top: 10px;
+    }
+
+    .Increase-Safety-icon {
+        width: auto;
+        height: auto;
+        max-width: 60px;
+    }
+
+    /* Пятая секция */
+    .five_list {
+        margin-top: 40px;
+        flex-direction: column;
+        padding: 0 15px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .container_five_list {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .testimonial-title {
+        padding-left: 0;
+        margin-top: 30px;
+        text-align: center;
+        font-size: 12px;
+    }
+
+    .testimonial-title h1 {
+        font-size: 14px;
+    }
+
+    .What_People, .Says {
+        padding-left: 0;
+        text-align: center;
+        font-size: 24px;
+        display: block;
+    }
+
+    .photo_man {
+        padding-left: 0;
+        margin-top: 20px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .photo_man img {
+        width: 80%;
+        height: auto;
+        max-width: 250px;
+    }
+
+    .white_strelka_two, .red_strelka_two {
+        display: none;
+    }
+
+    .five_list_text {
+        margin-left: 0;
+        margin-top: 20px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .Craig_Berthed {
+        margin-left: 0;
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    .Client {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .stars, .point {
+        margin-left: 0;
+        display: flex;
+        justify-content: center;
+    }
+
+    /* Шестая секция */
+    .six_list {
+        margin-top: 40px;
+        flex-direction: column;
+        padding: 0 15px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .mini_title_six {
+        padding-left: 0;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .big_title_six {
+        margin-top: 15px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .black_six, .red_six {
+        padding-left: 0;
+        font-size: 24px;
+        margin-top: 5px;
+    }
+
+    .image1, .image2, .image3, .image4 {
+        margin-top: 20px;
+        margin-left: 0;
+        padding-left: 0;
+        display: flex;
+        justify-content: center;
+    }
+
+    .image1 img, .image2 img, .image3 img, .image4 img {
+        width: 80px;
+        height: auto;
+    }
+
+    .title_element1, .title_element_2, .title_element_3, .title_element_4 {
+        margin-left: 0;
+        margin-top: 10px;
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .text_element1, .text_element2, .text_element3, .text_element4 {
+        margin-left: 0;
+        margin-top: 10px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .six_list_big_photo {
+        margin-top: 30px;
+        padding-left: 0;
+        display: flex;
+        justify-content: center;
+    }
+
+    .six_list_big_photo img {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+        border-radius: 20px;
+    }
+
+    /* Седьмая секция */
+    .seven_list {
+        margin-top: 40px;
+        flex-direction: column;
+        padding: 0 15px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .mini_title_seven {
+        padding-left: 0;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .big_title_seven {
+        flex-direction: column;
+        margin-top: 15px;
+    }
+
+    .black_title_seven, .red_title_seven {
+        padding-left: 0;
+        font-size: 24px;
+        text-align: center;
+        margin-top: 5px;
+    }
+
+    /* Блоги */
+    .house1, .house2, .house3 {
+        margin-top: 0;
+        padding-left: 0;
+    }
+
+    .photo_house_1, .photo_house_2, .photo_house_3 {
+        margin-top: 30px;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+
+    .photo_house_1 img, .photo_house_2 img, .photo_house_3 img {
+        width: 100%;
+        height: auto;
+        border-radius: 15px;
+    }
+
+    .title_house_1, .title_house_2, .title_house_3 {
+        padding: 0 15px;
+        margin-top: 15px;
+        font-size: 18px;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    .text_house_1, .text_house_2, .text_house_3 {
+        padding: 0 15px;
+        margin-top: 10px;
+        font-size: 14px;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    .Read_more, .Read_more2, .Read_more3 {
+        padding: 0 15px;
+        margin-top: 10px;
+        text-align: center;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+
+    .strelka_under_photo, .strelka_under_photo2, .strelka_under_photo3 {
+        display: none;
+    }
+
+    /* Подвал */
+    .podval {
+        margin-top: 40px;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .podval_logo {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .mini_logo {
+        justify-content: center;
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    .stolbik_two, .stolbik_three {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .Quick_Links, .Contact_Info, .About_us2, .Services2, .Benefits, .Blog2, .Latest_News {
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .phone-number-pl {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .icon-pl {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    .title-pl-text, .subtitle-pl-text {
+        font-size: 14px;
+    }
+
+    .Subscribe {
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .email_stroka {
+        width: 100%;
+        height: auto;
+        padding: 0 15px;
+        box-sizing: border-box;
+        margin: 15px 0 0 0;
+    }
+
+    .button_plane {
+        padding-left: 0;
+        display: flex;
+        justify-content: center;
+        margin: 0;
+        margin-right: 1px;
+    }
+
+    .style-email {
+        width: 100%;
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .backgroundp {
+        height: auto;
+        padding: 0;
+        background-size: cover;
+        background-attachment: scroll;
+        width: 100%;
+        overflow-x: hidden;
+    }
+}
+
+

@@ -1,0 +1,158 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.navbar{
+    width: 100%;
+    margin: auto; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    margin-top: 26px;
+    margin-left: auto; /* "Заталкивает" меню вправо */
+}
+.container{
+    max-width: 1350px;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 285px;
+    padding-top: 21px;
+
+  
+}
+.nav-list{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    
+}
+.nav-link{
+    text-decoration: none;
+    color: #5E2727 ;
+    font-weight: 400;
+}
+/* кнопка с номером */
+.nav-number{ 
+    width: 177px;
+    height: 61px;
+    background-color: #5E2727;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 18px; 
+}
+.nav-item{
+    padding-right: 15px;
+}
+.text-block{
+font-size: 52px;
+}
+.red{
+color: #5E2727;
+}
+.text{
+font-size: 16px;
+color: #777777;
+margin-top: 15px;
+}
+.button{ 
+    width: 177px;
+    height: 61px;
+    background-color: #5E2727;
+    display: flex;  /*текст находится в середине кнопки*/
+    justify-content: center; /*текст в середине от левого края*/
+    align-items: center; /*текст в середине от верха*/
+    color: white;
+    font-size: 18px; 
+    margin-top: 30px;
+}
+
+.one-list-pic{
+    display: flex;
+}
+
+
+.picture_1{
+    width: 968px;
+    height: 862px;
+    flex-shrink: 0; /*предотварщает сжатие изображения */
+    margin-top: 39px;   
+
+}
+.one_list{
+    max-width: 1350px;
+    margin: 0;
+    padding: 0;
+    padding-left: 285px;
+    margin-top: 268px;
+}
+
+.two_list{
+    max-width: 1350px;
+    margin: 0;
+    padding: 0;
+    margin-left: 53px;
+    width: 690px;
+    height: 626px;
+}
+.two_list_pic{
+    display: flex;
+    margin-top: 119px;
+}
+.about_us{
+    font-size: 18px;
+    color: #5E2727;
+}
+.title-block_2{
+    margin-top: 7px;
+
+}
+.title_black{
+    font-size: 42px;  
+    color:black;
+
+}
+.title_red{
+    font-size: 42px;  
+    color:#5E2727;
+}
+.title_red-2{
+    font-size: 42px;  
+    color:#5E2727;
+
+}
+.title_black-2{
+    font-size: 42px;  
+    color:black;
+}
+.text_block_2{
+    color: #777777;
+    font-size: 16px;
+}
+.text_one{
+    margin-bottom: 7px;
+}
+.button_2{
+    width: 153px;
+    height: 61px;
+    background-color: #342222;
+    display: flex;  /*текст находится в середине кнопки*/
+    justify-content: center; /*текст в середине от левого края*/
+    align-items: center; /*текст в середине от верха*/
+    color: #FFFFFF;
+    font-size: 18px; 
+    margin-left: 0px;
+    margin-top: 35px;
+}
+.photo_2{
+    /* display: block; Чтобы избежать лишних отступов */
+    /* height: auto;   Сохраняем пропорции */
+    margin-left: 144px;
+    margin-top: 26px;
+
+}
